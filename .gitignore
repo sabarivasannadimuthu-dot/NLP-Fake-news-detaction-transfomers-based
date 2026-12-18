@@ -1,0 +1,45 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+*.log
+
+dataset/dataset/*
+!data/raw/.gitkeep
+
+models/*
+!models/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+.DS_Store
+
+# c given
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.pem
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+*.zip
+.DS_Store
